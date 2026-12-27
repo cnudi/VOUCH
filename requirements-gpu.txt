@@ -1,0 +1,4 @@
+-r requirements.txt
+vllm>=0.6
+torch
+huggingface_hub
